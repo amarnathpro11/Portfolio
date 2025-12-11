@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Personal Developer Portfolio of a Creative Software Engineer">
+    <title>Developer Portfolio BY Amarnath</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <a href="#" class="logo">Dev<span class="dot">.</span>Amarnath</a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <header id="home" class="hero">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <span class="greeting">Hello, I'm</span>
+                <h1 class="name">Amarnath</h1>
+                <h2 class="role">Software Developer</h2>
+                <p class="bio">I build accessible, pixel-perfect, and performant web experiences that look great and work even better.</p>
+                <div class="cta-buttons">
+                    <a href="#projects" class="btn btn-primary">View My Work</a>
+                    <a href="#contact" class="btn btn-outline">Contact Me</a>
+                </div>
+            </div>
+            <div class="hero-image-wrapper">
+                <div class="hero-blob"></div>
+                <!-- User image -->
+                <img src="assets/profile.jpg" alt="Amarnath" class="hero-img">
+            </div>
+        </div>
+    </header>
+
+    <section class="tech-stack-ticker">
+        <div class="ticker-wrap">
+            <div class="ticker-item"><i class="fa-brands fa-html5"></i> HTML5</div>
+            <div class="ticker-item"><i class="fa-brands fa-css3-alt"></i> CSS3</div>
+            <div class="ticker-item"><i class="fa-brands fa-js"></i> JavaScript</div>
+            <div class="ticker-item"><i class="fa-brands fa-react"></i> React</div>
+            <div class="ticker-item"><i class="fa-brands fa-android"></i> Android Java</div>
+            <div class="ticker-item"><i class="fa-brands fa-git-alt"></i> Git</div>
+            <div class="ticker-item"><i class="fa-brands fa-python"></i> Python</div>
+            <div class="ticker-item"><i class="fa-brands fa-docker"></i> Docker</div>
+            <div class="ticker-item"><i class="fa-solid fa-brain"></i> Machine Learning</div>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>I started my software journey from curiosity. Through that, I learned to love the process of creating from scratch. Since then, this has led me to software development as it fulfills my love for learning and building things.</p>
+                    <h3 style="margin-bottom: 2rem; color: #fff;">Education</h3>
+                    <div class="education-timeline">
+                        <div class="education-item">
+                            <span class="education-period">July 2024 - June 2026</span>
+                            <h3>Manipal Institute of Technology, MAHE</h3>
+                            <h4>Master of Computer Applications (MCA)</h4>
+                            <p class="grade">CGPA: 7.41</p>
+                        </div>
+                        <div class="education-item">
+                            <span class="education-period">Sept 2021 - July 2024</span>
+                            <h3>St. Anne's Degree College, Mangalore University</h3>
+                            <h4>Bachelor of Computer Applications (BCA)</h4>
+                            <p class="grade">CGPA: 9.29</p>
+                        </div>
+                        <div class="education-item">
+                            <span class="education-period">2019 - 2021</span>
+                            <h3>St. Anne's PU College, Karnataka</h3>
+                            <h4>Pre-University Education</h4>
+                            <p class="grade">Percentage: 87.5%</p>
+                        </div>
+                        <div class="education-item">
+                            <span class="education-period">2019</span>
+                            <h3>St. Anne's High School, Karnataka</h3>
+                            <h4>SSLC</h4>
+                            <p class="grade">Percentage: 90.7%</p>
+                        </div>
+                    </div>
+                    
+                    <div class="services-list">
+                        <div class="service">
+                            <i class="fa-solid fa-code"></i>
+                            <div>
+                                <h4>Web Development</h4>
+                                <p>Modern and mobile-ready websites.</p>
+                            </div>
+                        </div>
+                        <div class="service">
+                            <i class="fa-solid fa-mobile-screen"></i>
+                            <div>
+                                <h4>App Development</h4>
+                                <p>Standard compliant application development.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">Selected Projects</h2>
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <article class="project-card">
+                    <div class="project-image">
+                        <img src="assets/project1.jpg" alt="Movie Recommendation System" class="placeholder-img" style="object-fit: cover; object-position: top;">
+                    </div>
+                    <div class="project-info">
+                        <h3>Movie Recommendation System</h3>
+                        <div class="tags">
+                            <span>Machine Learning</span>
+                            <span>Python</span>
+                            <span>NLP</span>
+                        </div>
+                        <p>Developed a recommendation system using collaborative filtering and sentiment analysis on IMDb reviews. Features dynamic actor profile cards.</p>
+                        <div class="project-links">
+                            <a href="https://github.com/amarnathpro11/Movie_Recommendation.git" class="link-item"><i class="fa-brands fa-github"></i> Code</a>
+                            <!-- <a href="#" class="link-item"><i class="fa-solid fa-up-right-from-square"></i> Demo</a> -->
+                        </div>
+                    </div>
+                </article>
+
+
+                <!-- Project 2 -->
+                <article class="project-card">
+                    <div class="project-image">
+                        <img src="assets/project2.png" alt="Cara E-commerce Website" class="placeholder-img" style="object-fit: cover; object-position: top;">
+                    </div>
+                    <div class="project-info">
+                        <h3>E-commerce Website</h3>
+                        <div class="tags">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                        </div>
+                        <p>A responsive clothing store featuring Home, Shop, Blog, and Contact pages with interactive product displays and form validation.</p>
+                        <div class="project-links">
+                            <a href="https://github.com/amarnathpro11/Ecommerce.git" class="link-item"><i class="fa-brands fa-github"></i> Code</a>
+                            <!-- <a href="https://ecommerce-3fs7.onrender.com" class="link-item"><i class="fa-solid fa-up-right-from-square"></i> Demo</a> -->
+                        </div>
+                    </div>
+                </article>
+                
+                <!-- Project 3 -->
+                <article class="project-card">
+                    <div class="project-image">
+                        <img src="assets/project3.jpg" alt="WordNest Dictionary App" class="placeholder-img" style="object-fit: cover;">
+                    </div>
+                    <div class="project-info">
+                        <h3>WordNest - Dictionary App</h3>
+                        <div class="tags">
+                            <span>Java</span>
+                            <span>Android</span>
+                            <span>API</span>
+                            <span>XML</span>
+                        </div>
+                        <p>An interactive dictionary app featuring real-time word lookup, bookmarks, search history, and 'Word of the Day'.</p>
+                        <div class="project-links">
+                            <a href="https://github.com/amarnathpro11/WordNest.git" class="link-item"><i class="fa-brands fa-github"></i> Code</a>
+                            <!-- <a href="#" class="link-item"><i class="fa-solid fa-up-right-from-square"></i> Demo</a> -->
+                        </div>
+                    </div>
+                </article>
+            </div>
+
+            <div class="view-more-container">
+                <a href="https://github.com/amarnathpro11?tab=repositories" target="_blank" class="btn btn-outline">
+                    View More Projects <i class="fa-solid fa-arrow-right-long"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <h2 class="section-title">Let's Talk</h2>
+                    <p class="contact-desc">Have a project in mind or just want to say hi? Feel free to send me a message.</p>
+                    <div class="social-links">
+                        <a href="https://github.com/amarnathpro11"><i class="fa-brands fa-github"></i></a>
+                        <a href="https://www.linkedin.com/in/amarnathk2003/"><i class="fa-brands fa-linkedin"></i></a>
+                        
+                        <a href="mailto:amarnath11052003@gmail.com"><i class="fa-solid fa-envelope"></i></a>
+                    </div>
+                </div>
+                <form class="contact-form">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" placeholder="Amarnath K" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" placeholder="amarnath11052003@gmail.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" placeholder="Your message here..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; Amarnath Portfolio <i class="fa-solid fa-heart"></i></p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
